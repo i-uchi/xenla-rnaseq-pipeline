@@ -4,7 +4,7 @@
 
 set -euo pipefail
 
-GFF3="./0111R7_XENLA_9.2_Xenbase.gff3"
+GFF3="./0115R7_XENLA_9.2_Xenbase.gff3"
 MERGELIST="./mergelist.txt"
 THREADS=8
 
