@@ -1,7 +1,7 @@
 #!/bin/bash
 # Environment: Local macOS (StringTie v1.3.4d)
 # Prerequisite: Run in the directory containing data_1.bam - data_18.bam
-#               and 0111R7_XENLA_9.2_Xenbase.gff3.
+#               and 0115R7_XENLA_9.2_Xenbase.gff3.
 
 set -euo pipefail
 
