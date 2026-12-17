@@ -5,7 +5,7 @@
 
 set -euo pipefail
 
-GFF3="./0111R7_XENLA_9.2_Xenbase.gff3"
+GFF3="./0115R7_XENLA_9.2_Xenbase.gff3"
 THREADS=8
 
 stringtie -p ${THREADS} -G "${GFF3}" -o ./data_1.gtf -l data_1 ./data_1.bam
